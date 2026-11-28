@@ -3397,3 +3397,14 @@
   source: jamespot-site
   origin: https://jamespot.com/wp-content/uploads/2024/10/Application-Enquête-Jamespot-1.jpg
   added: 2026-11-10
+
+- slug: super-dsi-jeu-accueil
+  file: produit/super-dsi-jeu-accueil.jpg
+  caption: "Écran d'accueil du jeu Super DSI de Jamespot sur fond sombre : réglage de l'effectif et du prix du poste, neuf briques du SI collaboratif, bouton Prendre son poste"
+  tags: [super dsi, jeu, souveraineté, résilience, simulateur, dsi, serious game, outils]
+  kind: capture
+  fit: [wide, right]
+  status: approved
+  source: jamespot
+  origin: https://diagnostic-souverainete-numerique.jamespot.com/outils/super-dsi
+  added: 2026-11-28
