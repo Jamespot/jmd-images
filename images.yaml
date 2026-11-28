@@ -3408,3 +3408,14 @@
   source: jamespot
   origin: https://diagnostic-souverainete-numerique.jamespot.com/outils/super-dsi
   added: 2026-11-28
+
+- slug: qr-super-dsi-jeu
+  file: schemas/qr-super-dsi-jeu.png
+  caption: "QR code noir sur fond blanc qui ouvre le jeu Super DSI de Jamespot, à scanner depuis une slide ou un support imprimé"
+  tags: [qr code, super dsi, jeu, souveraineté, lien, scanner, outils]
+  kind: schema
+  fit: [inline, right]
+  status: approved
+  source: generated
+  origin: https://diagnostic-souverainete-numerique.jamespot.com/outils/super-dsi
+  added: 2026-11-28
